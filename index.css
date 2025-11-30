@@ -1,0 +1,40 @@
+.parent{
+     height: 70vh;
+     width: 100vw;
+     background-color: black;
+     display: flex;
+     flex-direction: column;
+     justify-content: center;
+     gap: 5px;
+     align-items: center;
+
+}
+body{
+     margin: 0;
+
+}
+.transition-box {
+     width: 100px;
+     height: 100px;
+     /* background-color: aqua; */
+     animation: visualiserotate 2s ease-in-out  infinite;
+}
+@keyframes visualiserotate{
+     0% {
+          background-color: blue;
+          transform: rotate(0) scale(1);
+
+     }
+     50% {
+          background-color: greenyellow;
+          border-radius: 50%;
+          transform: rotate(180deg) scale(2);
+
+     }
+
+     100% {
+          background-color: aqua;
+          transform: rotate(360deg) scale(1);
+          
+     }
+}
